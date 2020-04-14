@@ -1,11 +1,17 @@
-1.[Installation](Installation)
+## Getting started
 
-2.[Package description](Package-Description)
+[Installation](Installation)
 
-3.[Quick start](Quick-start)
+[Package description](Package-Description)
 
-4.[Choosing parameters](Parameter-choices)
+## Running SigMA
 
-5.[Optimize the algorithm for your dataset](Optimize)
+[Quick start](Quick-start)
 
-6.[Tune a new model](Tune)
+[Choosing parameters](Parameter-choices)
+
+## Optimizing SigMA for your dataset
+
+[Optimize the algorithm for your dataset](Optimize)
+
+[Tune a new model](Tune)
