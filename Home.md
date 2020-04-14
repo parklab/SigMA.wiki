@@ -1,8 +1,8 @@
 [Installation](Installation)
 
-[Quick start](Quick-start)
-
 [Package description](Package-Description)
+
+[Quick start](Quick-start)
 
 [Choosing parameters](Parameter-choices)
 
