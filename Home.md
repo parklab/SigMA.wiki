@@ -1,11 +1,11 @@
-[Installation](Installation)
+1.[Installation](Installation)
 
-[Package description](Package-Description)
+2.[Package description](Package-Description)
 
-[Quick start](Quick-start)
+3.[Quick start](Quick-start)
 
-[Choosing parameters](Parameter-choices)
+4.[Choosing parameters](Parameter-choices)
 
-[Optimize the algorithm for your dataset](Optimize)
+5.[Optimize the algorithm for your dataset](Optimize)
 
-[Tune a new model](Tune)
+6.[Tune a new model](Tune)
