@@ -2,7 +2,7 @@
 
 [Quick start](Quick-start)
 
-[Package description and usage](Package-Description)
+[Package description](Package-Description)
 
 [Choosing parameters](Parameter-choices)
 
