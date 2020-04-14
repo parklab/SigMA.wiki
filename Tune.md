@@ -1,0 +1,3 @@
+Tuning of the new model can be done by the user and this model can be added to the system files of SigMA for future use. However currently only quick simulations are available, while the simulations for built in SigMA packages were done specifically for libraries of the sequencing platforms used in the sequencing of the datasets. Quick simulations may diminish the performance of the algorithm, contact authors for simulations specific to your sequencing platform. We are working on making the sequencing platform specific simulations available to all the users, and this functionality will be available in the next version.
+
+An example macro that guides the users through steps of tuning can be found in `SigMA/examples/test_tune_example.R`.
