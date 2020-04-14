@@ -11,17 +11,13 @@ You can use built in models and adjust the thresholds applied on the MVA score. 
 
 An example macro to do this calculation can be found in `SigMA/examples/test_determine_cutoff.R`. To summarize what is done in the example:
 
-a.  The best data setting is determined to use in run() function with find_data_setting() function. This simply compares the mutation counts in your dataset to the ones used in training the built in models and returns the closest option.  
+* The best data setting is determined to use in run() function with find_data_setting() function. This simply compares the mutation counts in your dataset to the ones used in training the built in models and returns the closest option.  
+* Simulations are generated from WGS data using quick_simulations() function
+* SigMA is run with the data option determined in step a
+* Thresholds for specific FPR and sensitivity settings are determined with get_threshold() function.
+* Thresholds are provided to run() function and SigMA is run on the dataset. Columns indicating the presence of Sig3 is generated automatically based by cutting on the `Signature_3_mva` column based on the thresholds fed into the run function.
 
-b.  Simulations are generated from WGS data using quick_simulations() function
-
-c.  SigMA is run with the data option determined in step a
-
-d.  Thresholds for specific FPR and sensitivity settings are determined with get_threshold() function.
-
-e.  Thresholds are provided to run() function and SigMA is run on the dataset. Columns indicating the presence of Sig3 is generated automatically based by cutting on the `Signature_3_mva` column based on the thresholds fed into the run function.
-
-## Step by step 
+### Step by step 
 
 **1.** Copy the example to edit it for your own dataset
 `cd SigMA`
