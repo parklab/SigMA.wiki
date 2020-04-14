@@ -1,10 +1,10 @@
 [Installation](Installation)
 
-[Quick start](Quick_start)
+[Quick start](Quick-start)
 
-[Package description and usage](Package_Description)
+[Package description and usage](Package-Description)
 
-[Choosing parameters](Parameter_choices)
+[Choosing parameters](Parameter-choices)
 
 [Optimize the algorithm for your dataset](Optimize)
 
