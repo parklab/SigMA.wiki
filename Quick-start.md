@@ -1,27 +1,53 @@
 After following the [Installation](https://github.com/parklab/SigMA/wiki/Installation) you can get started.
 
 
-or option two maf file:
 
+##  Input/Output file format
 
-### 6. Input/Output file format
-
-#### Input 
+### Input 
 
 **MAF file example:** 
 
-`Rscript test_maf.R`
+An example script that runs on an example maf file input is provided:
+`Rscript examples/test_maf.R`
 
-As can be seen in test_maf.R, set `file_type = 'maf'` in `make_matrix()` function to create 96-dimensional matrix from your mutation calls and then run SigMA. Replace the input to direct to your mutation calls. Then update the `data` and `tumor_type` options, see []. 
+As can be seen in test_maf.R, set `file_type = 'maf'` in `make_matrix()` function to create 96-dimensional matrix from your mutation calls in maf format and then SigMA is run.
+
+You can start with this code skeleton and:  
+ * Replace the input to set to your mutation calls:
+
+Replace:
+```
+data_file<- system.file("extdata/examples/test_mutations_50sample.maf", package="SigMA")
+```
+with
+```
+data_file <- <local_path_to_your_input>
+```
+
+ * Update the `data` and `tumor_type` options, see how to find the best [parameter settings](https://github.com/parklab/SigMA/wiki/Parameter-choices). 
 
 **VCF file example:** 
 
-`Rscript test.R`
+An example script that runs on example vcf files is provided:
+`Rscript examples/test.R`
 
-Direct SigMA to a directory with multiple VCF files. Two test samples can be found in:
-`cd SigMA/inst/extdata/vcf_examples`
+As can be seen in test.R, set `file_type = 'vcf'` in `make_matrix()` function to create 96-dimensional matrix from your mutation calls in maf format and then SigMA is run.
 
-#### Output
+You can start with this code skeleton and:  
+ * Replace the input to direct to your mutation calls, a directory that only contains the vcf files to be processed by SigMA. In test.R:
+
+replace:
+```
+data_dir <- system.file("extdata/vcf_examples/", package="SigMA")
+```
+with
+```
+data_dir <- <local_path_to_your_input_file>
+```
+ * Update the `data` and `tumor_type` options, see how to find the best [parameter settings](https://github.com/parklab/SigMA/wiki/Parameter-choices). 
+
+### Output
 
 There are two different outputs formats a large format or a lite format where the information in the large format is summarized using `lite_df()` function. The conversion can be done after the output is produced using the output file of the `run()` function, let's say is called output_file_name:
 
