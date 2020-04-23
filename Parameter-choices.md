@@ -4,24 +4,34 @@ Using `list_tumor_types()` function you can see the options for `tumor_type` par
  
 Tags and descriptions of performance of SigMA for signature 3 detection. The exploratory tumor types should be used with `do_mva = F` and `do_assign = F` settings for the `run()` function for these tumor types if you want to investigate presence of Signature_3 set `add_sig3 = T` which will then allow assignment of Signature 3 to the tumors even if this signature was not discovered by NMF in the WGS data for these tumor types.
  
+Tumor types with tuned MVA models
 
-| Tumor type                           | Tag           | Details     | Platform        |
-| ------------------------------------ | ------------- | ----------- | --------------- |
-| Rare bone sarcomas/chondrosarcoma    | bone_other    | Tested      | Exome/WGS       |
-| Urothelial Bladder Cancer            | bladder       | Exploratory | Panel/Exome/WGS |
-| Breast Cancer                        | breast        | Tested      | Panel/Exome/WGS |
-| Colorectal Adenocarcinoma            | crc           | Exploratory | Panel/Exome/WGS |
-| Oesophageal Carcinoma                | eso           | Tested      | Panel/Exome/WGS |
-| Ewing Sarcoma                        | ewing         | Tested      | Exome/WGS       |
-| Glioblastoma                         | gbm           | Exploratory | Panel/Exome/WGS |
-| Lung Adenocarcinoma                  | lung          | Exploratory | Panel/Exome/WGS |
-| Lymphoma                             | lymph         | Exploratory | Panel/Exome/WGS |
-| Medulloblastoma                      | medullo       | Tested      | Exome/WGS       |
-| Osteosarcoma                         | osteo         | Tested      | Panel/Exome/WGS |
-| Ovarian Cancer                       | ovary         | Tested      | Panel/Exome/WGS |
-| Pancreas Adenocarcinoma              | panc_ad       | Tested      | Panel/Exome/WGS |
-| Pancreas Neuroendocrine              | panc_en       | Tested      | Panel/Exome/WGS |
-| Prostate Adenocarcinoma              | prost         | Tested      | Panel/Exome/WGS |
-| Stomach Adenocarcinoma               | stomach       | Tested      | Panel/Exome/WGS |
-| Thyroid Cancer                       | thy           | Exploratory | Panel/Exome/WGS |
-| Uterine corpus endometrial carcinoma | uterus        | Tested      | Panel/Exome/WGS |
+| Tumor type                           | Tag           | Platform        |
+| ------------------------------------ | ------------- | --------------- |
+| Urothelial Bladder Cancer            | bladder       | Panel/Exome/WGS | 
+| Breast Cancer                        | breast        | Panel/Exome/WGS |
+| Oesophageal Carcinoma                | eso           | Panel/Exome/WGS |
+| Ewing Sarcoma                        | ewing         | Exome/WGS       |
+| Leiomyosarcoma                       | lms           | Panel/Exome/WGS |
+| Medulloblastoma                      | medullo       | Exome/WGS       |
+| Osteosarcoma                         | osteo         | Panel/Exome/WGS |
+| Ovarian Cancer                       | ovary         | Panel/Exome/WGS |
+| Pancreas Adenocarcinoma              | panc_ad       | Panel/Exome/WGS |
+| Pancreas Neuroendocrine              | panc_en       | Panel/Exome/WGS |
+| Prostate Adenocarcinoma              | prost         | Panel/Exome/WGS |
+| Stomach Adenocarcinoma               | stomach       | Panel/Exome/WGS |
+| Uterine corpus endometrial carcinoma | uterus        | Panel/Exome/WGS |
+
+Tumor types without tuned MVA models but with references calculated based on WGS
+
+| Tumor type                           | Tag           | 
+| ------------------------------------ | ------------- |  
+| Biliary Tract Cancer                 | biliary       | 
+| Cervical Cancer                      | cervix        | 
+| Colorectal Adenocarcinoma            | crc           | 
+| Glioblastoma                         | glioma        | 
+| Head and Neck Cancer                 | head          | 
+| Leukemia                             | leuk          |  
+| Lung Adenocarcinoma                  | lung          | 
+| Lymphoma                             | lymph         | 
+| Thyroid Cancer                       | thyroid       | 
