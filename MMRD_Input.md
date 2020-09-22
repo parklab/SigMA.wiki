@@ -1,0 +1,45 @@
+# MMRD input file format
+
+**This page is under construction**
+
+## Calculating indels that overlap with repeat regions
+
+### Using bedtools (Suggested)
+
+If you have access to a Linux machine using it is much faster to use bedtools than the alternative below. This calculation can be done either from vcf or maf files with the few steps below:
+
+**Step1:** Create a bed file containing indels
+
+```
+cd examples
+Rscript convert_muts_to_bed.R [file_type] [input] [mut_bed_file]
+```
+Description of the input arguments
+
+`file_type`: "maf" or "vcf"
+
+`input`: either the path to the maf file or path to the directory containing only the vcf files
+
+`mut_bed_file`: path for the output file where mutations will be saved in bed format
+
+**Step2:** Intersect bed files defining repeat regions and mutation bed file
+
+```
+./overlap_with_repeat_regions.sh  [bed_list] [mut_bed_file] [output_file]
+```
+Description of the input arguments:
+
+`bed_list`: a file containing the list of bed files that contain the repeat regions. These files can be found in `SigMA/inst/extdata/repeat_bed_files/`. You can obtain a list by doing `ls SigMA/inst/extdata/repeat_bed_files/ > repeat_bed_list.txt`
+
+`mut_bed_file`: path for bed file containing mutations
+
+`output_file`: this path will be used to save two files, one that contains the bed files with mutations that overlap with repeat regions and another one that is names as `counts_<output_file>.csv` that has indel counts overlaping with repeat regions per sample using SigMA/examples/make_table_indel_repeat.R.
+
+**Step3:** Combine the indel counts with the 96-dimensional matrix of single base substitutions. Make sure that the tumor columns agree.
+
+### Using the Rscript
+
+
+## Input file format
+
+The input 
