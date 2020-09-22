@@ -20,8 +20,9 @@ Description of the input arguments
 
 `mut_bed_file`: path for the output file where mutations will be saved in bed format
 
-**Step2:** Intersect bed files defining repeat regions and mutation bed file
+**Step2:** Intersect bed files defining repeat regions and mutation bed file.
 
+The following macro is also in the `SigMA/examples` folder.
 ```
 ./overlap_with_repeat_regions.sh  [bed_list] [mut_bed_file] [output_file]
 ```
