@@ -15,3 +15,7 @@
 [Optimize the algorithm for your dataset](Optimize)
 
 [Tune a new model](Tune)
+
+## SigMA for MMRD detection
+
+[Creating the input file](MMRD_Input)
