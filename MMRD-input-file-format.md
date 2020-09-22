@@ -33,9 +33,15 @@ Description of the input arguments:
 
 `output_file`: this path will be used to save two files, one that contains the bed files with mutations that overlap with repeat regions and another one that is names as `counts_<output_file>.csv` that has indel counts overlaping with repeat regions per sample using SigMA/examples/make_table_indel_repeat.R.
 
-**Step3:** Combine the indel counts with the 96-dimensional matrix of single base substitutions. Make sure that the tumor columns agree.
+**Step3:** Combine the indel counts with the 96-dimensional matrix of single base substitutions. Make sure that the tumor columns agree in different input files. After loading SigMA:
+
+```
+df <- combine_SBS_indel(file_SBS, file_repeat, mut_bed_file)
+```
 
 ### Using the built-in function
+
+A much slower but a more straightforward option is to use the built-in run_overlap_repeats() function. 
 
 After loading the algorithm you can calculate indels that overlap with repeat regions by:
 ```run_overlap_repeats(input = <input_maf_file> or <input vcf dir>, file_type = 'maf' or'vcf')```
