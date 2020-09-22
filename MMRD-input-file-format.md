@@ -55,6 +55,7 @@ Description of input arguments:
 A much slower but a more straightforward option is to use the built-in run_overlap_repeats() function. 
 
 After loading the algorithm you can calculate indels that overlap with repeat regions by:
+
 ```run_overlap_repeats(input = <input_maf_file> or <input vcf dir>, file_type = 'maf' or'vcf')```
 
 ## Input file format
