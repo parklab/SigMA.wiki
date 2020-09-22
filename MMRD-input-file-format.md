@@ -59,4 +59,4 @@ The input file should contain:
 *  A `tumor` columns with sample ids.
 *  Counts of small insertions and deletions `nins` and `ndel` columns
 *  Counts of small insertions and deletions overlapping with repeat regions `nmsi_ins` and `nmsi_del`.
-*  Optional: MSISensor score under the column `msisensor`.
+*  Optional: MSISensor score under the column `msisensor`. See: https://github.com/ding-lab/msisensor. 
