@@ -1,5 +1,3 @@
-# MMRD input file format
-
 **This page is under construction**
 
 ## Calculating indels that overlap with repeat regions
@@ -37,9 +35,16 @@ Description of the input arguments:
 
 **Step3:** Combine the indel counts with the 96-dimensional matrix of single base substitutions. Make sure that the tumor columns agree.
 
-### Using the Rscript
+### Using the built-in function
 
+After loading the algorithm you can calculate indels that overlap with repeat regions by:
+```run_overlap_repeats(input = <input_maf_file> or <input vcf dir>, file_type = 'maf' or'vcf')```
 
 ## Input file format
 
-The input 
+The input file should contain:
+*  The SBS mutational spectra in the first 96 columns
+*  A `tumor` columns with sample ids.
+*  Counts of small insertions and deletions `nins` and `ndel` columns
+*  Counts of small insertions and deletions overlapping with repeat regions `nmsi_ins` and `nmsi_del`.
+*  Optional: MSISensor score under the column `msisensor`
