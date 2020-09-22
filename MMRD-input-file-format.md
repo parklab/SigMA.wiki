@@ -2,6 +2,8 @@
 
 ## Calculating indels that overlap with repeat regions
 
+The repeat regions identified MSIProfiler, and MSISensor algorithms are combined and can be found in `inst/extdata/repeat_bed_files` directory. The following steps use these bed files to calculate the overlap of indels with the repeat regions.
+
 ### Using bedtools (Suggested)
 
 If you have access to a Linux machine using it is much faster to use bedtools than the alternative below. This calculation can be done either from vcf or maf files with the few steps below:
@@ -18,7 +20,7 @@ Description of the input arguments
 
 `input`: either the path to the maf file or path to the directory containing only the vcf files
 
-`mut_bed_file`: path for the output file where mutations will be saved in bed format
+`mut_bed_file`: path for the output file where mutations are saved in bed format
 
 **Step2:** Intersect bed files defining repeat regions and mutation bed file.
 
@@ -32,7 +34,7 @@ Description of the input arguments:
 
 `mut_bed_file`: path for bed file containing mutations
 
-`output_file`: this path will be used to save two files, one that contains the bed files with mutations that overlap with repeat regions and another one that is names as `counts_nmsi_<output_file>.csv` that has indel counts overlaping with repeat regions per sample using SigMA/examples/make_table_indel_repeat.R.
+`output_file`: this path will be used to save two files, one that contains the bed files with mutations that overlap with repeat regions and another one that is named as `counts_nmsi_<output_file>.csv` that has indel counts overlapping with repeat regions per sample using SigMA/examples/make_table_indel_repeat.R.
 
 **Step3:** Combine the indel counts with the 96-dimensional matrix of single base substitutions. Make sure that the tumor columns agree in different input files. After loading SigMA:
 
@@ -41,7 +43,7 @@ df <- combine_SBS_indel(file_SBS, file_overlap_repeat, mut_bed_file)
 ```
 Description of input arguments:
 
-`file_SBS`: A file containing SBS spectra. This file can be generated with output of make_matrix() function, 96 columns defining SBS spectra, tumor column with sample ids.
+`file_SBS`: A file containing SBS spectra. This file can be generated with the output of make_matrix() function, 96 columns defining SBS spectra, tumor column with sample ids.
 `file_overlap_repeat`: A file containing the number of insertions and deletions overlapping with repeat regions. This file can be generated with `overlap_with_repeat_regions.sh` script, it is saved as counts_nmsi_*.csv.
 `mut_bed_file`: Bed file containing indels. This file can be generated with convert_muts_to_bed.R macro.
 
