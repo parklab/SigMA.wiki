@@ -36,11 +36,14 @@ Description of the input arguments:
 
 `output_file`: this path will be used to save two files, one that contains the bed files with mutations that overlap with repeat regions and another one that is named as `counts_nmsi_<output_file>.csv` that has indel counts overlapping with repeat regions per sample using SigMA/examples/make_table_indel_repeat.R.
 
-**Step3:** Combine the indel counts with the 96-dimensional matrix of single base substitutions. Make sure that the tumor columns agree in different input files. After loading SigMA:
+**Step3:** Combine the indel counts with the 96-dimensional matrix of single base substitutions. After loading SigMA:
 
 ```
-df <- combine_SBS_indel(file_SBS, file_overlap_repeat, mut_bed_file)
+combine_SBS_indel(file_SBS, file_overlap_repeat, mut_bed_file)
 ```
+
+Make sure that the tumor columns agree in different input files.  The SBS file is updated to contain `nins`, `ndel`, `nmsi_ins` and `nmsi_del` columns.
+
 Description of input arguments:
 
 `file_SBS`: A file containing SBS spectra. This file can be generated with the output of make_matrix() function, 96 columns defining SBS spectra, tumor column with sample ids.
