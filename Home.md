@@ -18,4 +18,4 @@
 
 ## SigMA for MMRD detection
 
-[Creating the input file](MMRD_Input)
+[Creating the input file](MMRD-input-file-format)
