@@ -4,7 +4,8 @@
 
 The repeat regions identified MSIProfiler, and MSISensor algorithms are combined and can be found in `inst/extdata/repeat_bed_files` directory. The following steps use these bed files to calculate the overlap of indels with the repeat regions. The scripts are in `cd SigMA/examples`.
 
-### Using bedtools (Suggested)
+### Using bedtools
+**(Suggested)**
 
 If you have access to a Linux machine using it is much faster to use bedtools than the alternative below. This calculation can be done either from vcf or maf files with the few steps below:
 
