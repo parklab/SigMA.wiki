@@ -19,3 +19,5 @@
 ## SigMA for MMRD detection
 
 [Creating the input file](MMRD-input-file-format)
+
+[MMRD/MMRP/POLE classification](MMRD-classification)
