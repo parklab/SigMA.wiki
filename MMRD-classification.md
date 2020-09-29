@@ -16,6 +16,7 @@ Currently available for `tcga_mc3` and `msk` data settings. Example can be found
 
 **Step2:** Run classification
 
+**Example:*
 ```
 cd SigMA/examples/
 Rscript run_SigMA_MMRD.R
