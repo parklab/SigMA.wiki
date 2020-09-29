@@ -15,6 +15,7 @@ The bed files are located in `SigMA/inst/extdata/repeat_bed_files/`. The script 
 
 ```
 cd SigMA/examples/
+Rscript create_list_bedfiles.R [bed_list]
 source pull_bed_files_from_lfs.sh
 ```
 
@@ -34,12 +35,11 @@ Description of the input arguments
 **Step2:** Intersect bed files defining repeat regions and mutation bed file.
 
 ```
-Rscript create_list_bedfiles.R [bed_list]
 ./overlap_with_repeat_regions.sh  [bed_list] [mut_bed_file] [output_file]
 ```
 Description of the input arguments:
 
-`bed_list`: a file containing the list of bed files that contain the repeat regions. The first command creates the list.
+`bed_list`: a file containing the list of bed files that contain the repeat regions. The create_list_bedfiles.R script in Step0 creates the list.
 
 `mut_bed_file`: path for bed file containing mutations
 
