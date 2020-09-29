@@ -91,5 +91,7 @@ cd examples/
 Rscript create_list_bedfiles.R bed_list.txt
 source pull_bed_files_from_lfs.sh bed_list.txt
 
+Rscript convert_muts_to_bed.R maf example_muts_mmrd.maf example_muts_mmrd.bed
+
 
 ```
