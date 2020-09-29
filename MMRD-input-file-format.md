@@ -78,3 +78,18 @@ The input file should contain:
 *  Counts of small insertions and deletions `nins` and `ndel` columns
 *  Counts of small insertions and deletions overlapping with repeat regions `nmsi_ins` and `nmsi_del`.
 *  Optional: MSISensor score under the column `msisensor`. See: https://github.com/ding-lab/msisensor. 
+
+## Example
+
+```
+git clone https://github.com/parklab/SigMA
+cd SigMA
+git checkout -b dev
+git pull origin dev
+
+cd examples/
+Rscript create_list_bedfiles.R bed_list.txt
+source pull_bed_files_from_lfs.sh bed_list.txt
+
+
+```
