@@ -28,7 +28,7 @@ Description of the input arguments
 
 `input`: either the path to the maf file or path to the directory containing only the vcf files
 
-`mut_bed_file`: path for the output file where mutations are saved in bed format
+`mut_bed_file`: path for the output file where mutations will be saved in bed format
 
 **Step2:** Intersect bed files defining repeat regions and mutation bed file.
 
