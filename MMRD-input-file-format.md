@@ -16,6 +16,7 @@ The bed files are located in `SigMA/inst/extdata/repeat_bed_files/`. The script 
 ```
 cd SigMA/examples/
 Rscript create_list_bedfiles.R [bed_list]
+git lfs install --local --skip-smudge
 source pull_bed_files_from_lfs.sh [bed_list]
 ```
 
@@ -89,9 +90,11 @@ git pull origin dev
 
 cd examples/
 Rscript create_list_bedfiles.R bed_list.txt
+git lfs install --local --skip-smudge
 source pull_bed_files_from_lfs.sh bed_list.txt
 
 Rscript convert_muts_to_bed.R maf example_muts_mmrd.maf example_muts_mmrd.bed
+./overlap_with_repeat_regions.sh bed_list.txt example_muts_mmrd.bed indel_repeat.bed
 
 
 ```
