@@ -16,7 +16,7 @@ The bed files are located in `SigMA/inst/extdata/repeat_bed_files/`. The script 
 ```
 cd SigMA/examples/
 Rscript create_list_bedfiles.R [bed_list]
-source pull_bed_files_from_lfs.sh
+source pull_bed_files_from_lfs.sh [bed_list]
 ```
 
 **Step1:** Create a bed file containing indels
