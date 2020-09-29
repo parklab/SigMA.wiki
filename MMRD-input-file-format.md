@@ -14,6 +14,7 @@ If you have access to a Linux machine using it is much faster to use bedtools th
 The bed files are located in `SigMA/inst/extdata/repeat_bed_files/`. The script in `SigMA/examples/pull_bed_files_from_lfs.sh`.
 
 ```
+cd SigMA/examples/
 source pull_bed_files_from_lfs.sh
 ```
 
