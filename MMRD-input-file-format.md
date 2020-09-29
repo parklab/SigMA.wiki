@@ -95,6 +95,5 @@ source pull_bed_files_from_lfs.sh bed_list.txt
 
 Rscript convert_muts_to_bed.R maf example_muts_mmrd.maf example_muts_mmrd.bed
 ./overlap_with_repeat_regions.sh bed_list.txt example_muts_mmrd.bed indel_repeat.bed
-
-
+Rscript example_combine_files_mmrd.R
 ```
