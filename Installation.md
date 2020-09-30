@@ -3,7 +3,7 @@ https://git-lfs.github.com/
 
 Clone SigMA to your computer, run installation script:
 ```
-git lfs install
+git lfs install --local --skip-smudge
 git clone https://github.com/parklab/SigMA
 cd SigMA
 Rscript install.R
