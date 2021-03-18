@@ -6,6 +6,10 @@ After following the [Installation](https://github.com/parklab/SigMA/wiki/Install
 
 ### Input 
 
+Specify reference genome through one of the below:
+ * using the `ref_genome_name` parameter which takes `'hg19'` or `'hg38'` values 
+ * if you want to use a different reference genome you can install it and provide it by `ref_genome` parameter
+
 **MAF file example:** 
 
 An example script that runs on an example maf file input is provided:
@@ -64,6 +68,6 @@ In the lite file:
 * `exp_sig3` is the exposure of Signature 3 calculated with NNLS
 * `Signature_3_l_rat` is the likelihood ratio of the NNLS decomposition with Signature 3 considering the possibility of an alternative decompositions without Signature 3. A value of 0.5 indicate that an NNLS decomposition without Signature 3 is as likely.
 * `Signature_3_mva` is the SigMA score indicating the presence of Signature 3 estimated by the gradient boosting classifier implemented in SigMA
-* `pass_mva` and `pass_mva_strict` are booleans indicating the presence of Signature 3 with the looser and strict selection thresholds that corresponds to 10% FPR and 1-5% FPR respectively
+* `pass_mva` and `pass_mva_strict` are booleans indicating the presence of Signature 3 with the looser and strict selection thresholds that corresponds to 10% FPR and 1-5% FPR respectively. Produced only if `do_mva` is `True`.
 * `sigs_all` and `exps_all` are the names of signatures included in NNLS calculation and the exposures.
 * `categ` is the general category the sample falls into according to the dominant signatures. The `Signature_3_hc` indicates that the sample passes the strict threshold and hc stands for high confidence, and `Signature_3_lc` indicates that the sample passes the looser threshold but not the strict threshold.
