@@ -11,6 +11,7 @@
 [Choosing parameters](Parameter-choices)
 
 ## Frequently Asked Questions
+
 [FAQs][FAQs]
 
 ## Optimizing SigMA for your dataset
