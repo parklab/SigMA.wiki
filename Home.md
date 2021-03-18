@@ -12,7 +12,7 @@
 
 ## Frequently Asked Questions
 
-[FAQs][FAQs]
+[FAQs](FAQs)
 
 ## Optimizing SigMA for your dataset
 
