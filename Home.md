@@ -18,7 +18,7 @@
 
 [Optimize the algorithm for your dataset](Optimize)
 
-[Tune a new model](Tune)
+[Train a new model](Training-a-new-model)
 
 ## SigMA for MMRD detection
 
