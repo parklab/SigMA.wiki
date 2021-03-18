@@ -1,6 +1,4 @@
-# Tune and test a model
-
-Tuning of the new model can be done by the user and this model can be added to the system files of SigMA for future use. 
+Training of the new model saving it to the local system files of SigMA is currently possible. 
 
 An example macro that guides the users through steps of tuning can be found in `SigMA/examples/test_tune_example.R`.
 
