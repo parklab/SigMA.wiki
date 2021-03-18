@@ -6,10 +6,6 @@ After following the [Installation](https://github.com/parklab/SigMA/wiki/Install
 
 ### Input 
 
-Specify reference genome through one of the below:
- * using the `ref_genome_name` parameter which takes `'hg19'` or `'hg38'` values 
- * if you want to use a different reference genome you can install it and provide it by `ref_genome` parameter
-
 **MAF file example:** 
 
 An example script that runs on an example maf file input is provided:
@@ -50,6 +46,11 @@ with
 data_dir <- <local_path_to_your_input_file>
 ```
  * Update the `data` and `tumor_type` options, see how to find the best [parameter settings](https://github.com/parklab/SigMA/wiki/Parameter-choices). 
+
+
+***Specify reference genome through one of the below:***
+ * using the `ref_genome_name` parameter which takes `'hg19'` or `'hg38'` values 
+ * if you want to use a different reference genome you can install it and provide it by `ref_genome` parameter
 
 ### Output
 
