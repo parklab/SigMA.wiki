@@ -10,7 +10,8 @@
 
 [Choosing parameters](Parameter-choices)
 
-## [FAQs][FAQs]
+## Frequently Asked Questions
+[FAQs][FAQs]
 
 ## Optimizing SigMA for your dataset
 
