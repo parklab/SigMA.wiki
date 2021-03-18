@@ -103,4 +103,4 @@ The `categ` column in the saved lite file indicates summarizes the signature cat
 <a name="option2"></a>
 
 ### Option 2: 
-You can tune a new model for your dataset, following the [tuning tutorial](https://github.com/parklab/SigMA/wiki/Tune).
+You can tune a new model for your dataset, following the [tuning tutorial](https://github.com/parklab/SigMA/wiki/Training-a-new-model).
