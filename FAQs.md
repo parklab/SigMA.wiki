@@ -21,14 +21,17 @@ Yes, see [here](https://github.com/parklab/SigMA/wiki/Training-a-new-model).
 
 For each signature there are different measures produced which are discussed [here](https://github.com/parklab/SigMA/wiki/Quick-start). Below you can find some more details.
 
-Signature_3_l_rat indicates:
-(probability decomposition with Sig3)/(probability decomposition with Sig3 + probability decomposition without Sig3)
+Non-negative least squares (NNLS) calculations from `run()` function output:
+Sig3 is reported specifically in `exp_sig3` column. The rest of the signatures found in `exps_all` (or `exps_all_msi`) and `sigs_all` (or `sigs_all_msi`) columns, the difference between the columns ending with `_msi` is the consideration of mismatch repair deficiency specific signatures in the decomposition. 
+
+Signature_*_l_rat indicates:
+(probability decomposition with that signature)/(probability decomposition with that signature + probability decomposition without that signature)
 
 A value of 0.5 indicates that the mutations can be decomposed equally well with other signatures in the catalog, and a value above this value indicates that the decomposed spectrum better explains the mutations if Sig3 is used in the decomposition.
 
-To determine a threshold you can run the tuning example code for your dataset and this creates a file <input_file_name>simulation_predictions.csv. Using this file you can check the false positive rates with different thresholds on each variable. The file has a is_sig3 column this is sig3 status in WGS. Then you can see how many Sig3+ samples fall above your threshold and how many Sig3- samples fall above your threshold on Signature_3_l_rat values.
+`Signature_3_c*_ml` columns indicate the likelihood of Sig3+ clusters in WGS data. If you run in the lite mode you will find get a `Signature_3_ml` column which is the sum of all the `Signature_3_c*_ml` values. This indicates how likely the sample is to match a Sig3+ cluster in WGS. These values are independent of NNLS calculation. For other signatures similar columns exist (e.g. `Signature_clock_c*_ml`, `Signature_4_c*_ml`, etc.)
 
-Signature_3_c*_ml columns indicate the likelihood of Sig3+ clusters in WGS data. If you run in the lite mode you will find get a Signature_3_ml column which is the sum of all the Signature_3_c*_ml values. This indicates how likely the sample is to match to a Sig3+ cluster in WGS. This value is independent from NNLS calculation, so it can also be helpful.
+`Signature_3_mva` is the multivariate classification score that uses all the scores above. The `pass_mva` and `pass_mva_strict` are columns applied on the `Signature_3_mva` score.
 
 ***
 
