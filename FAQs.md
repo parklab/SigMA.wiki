@@ -11,7 +11,7 @@ The MVA models are trained using COSMIC catalog v2 and that version should be us
 
 ***
 
-**Can I tune a new model?**
+**Can I train a new model?**
 
 Yes, see [here](https://github.com/parklab/SigMA/wiki/Training-a-new-model).
 
