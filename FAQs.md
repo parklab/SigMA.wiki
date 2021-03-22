@@ -24,7 +24,7 @@ For each signature there are different measures produced which are discussed [he
 Non-negative least squares (NNLS) calculations from `run()` function output:
 Sig3 is reported specifically in `exp_sig3` column. The rest of the signatures found in `exps_all` (or `exps_all_msi`) and `sigs_all` (or `sigs_all_msi`) columns, the difference between the columns ending with `_msi` is the consideration of mismatch repair deficiency specific signatures in the decomposition. 
 
-Signature_*_l_rat indicates:
+Signature_*_l_rat (e.g. Signature_3_l_rat) indicates:
 (probability decomposition with that signature)/(probability decomposition with that signature + probability decomposition without that signature)
 
 A value of 0.5 indicates that the mutations can be decomposed equally well with other signatures in the catalog, and a value above this value indicates that the decomposed spectrum better explains the mutations if Sig3 is used in the decomposition.
