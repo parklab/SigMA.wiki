@@ -7,7 +7,7 @@ Specify reference genome in make_matrix() by ref_genome_name to `'hg19'` or `'hg
 
 **The COSMIC signature catalog version**
 
-The MVA models are trained using COSMIC catalog v2 and that version should be used to get accurate predictions. However apart from the MVA predictions other functionalities of SigMA can be used by setting `cosmic_version = 'v3'` in `run()`.
+The MVA models are trained using COSMIC catalog v2 and that version should be used to get accurate predictions. However apart from the MVA predictions other functionalities of SigMA can be used by setting `cosmic_version = 'v3'` in `run()`. The MMRD detection functionalities were implemented with `v3`.
 
 ***
 
