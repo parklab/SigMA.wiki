@@ -127,11 +127,10 @@ Each Signature_X_ml (or Signature_X_ml_msi if `check_msi = T`) column indicate t
 ```
 df <- run(<...>) # run SigMA
 df <- llh_max_characteristics(df, tumor_type, cosmic_version)
-head(df$cluster_sigs_all)
-head(df$cluster_exps_all)
 ```
 shows
 ```
+> head(df$cluster_sigs_all)
 [1] "Signature_2.Signature_13"                                         
 [2] "Signature_2.Signature_13"                                         
 [3] "Signature_5.Signature_14.Signature_15.Signature_10a.Signature_10b"
@@ -140,6 +139,7 @@ shows
 [6] "Signature_1.Signature_5.Signature_20.Signature_26.Signature_6"  
 ```
 ```
+> head(df$cluster_exps_all)
 [1] "0.379876383326604_0.479620279610456"                                                      
 [2] "0.379876383326604_0.479620279610456"                                                      
 [3] "0.104838013337862_0.117388801504446_0.102457262738129_0.247320034628237_0.153266503507717"
