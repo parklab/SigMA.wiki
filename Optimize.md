@@ -2,7 +2,7 @@ For obtaining the best performance it is important that the simulations used in 
 
 # Train a new model
 
-Training of the new model saving it to the local system files of SigMA is currently possible. 
+Training of the new model saving it to the local system files of SigMA is currently possible and it is the suggested option.
 
 ## Example macro
 
