@@ -20,7 +20,7 @@ Other available catalogs, that can be used in the training of new models:
 Is defined using the `data` parameter in `run()` function:
 
 ### There are three available classifiers for WES data, what is the difference?
-There are three values the `data` parameter can be set to that corresponds to whole exome data `seqcap`, `seqcap_probe` and the latest `tcga_mc3`. Note that `data = tcga_mc3` is not specific to the analysis of TCGA data but it only reflects the version of the TCGA mutation calls that were used in training of these models; these classifiers can also be used in exome data beyond TCGA if the mutation counts per sample are in agreement to that in TCGA. 
+There are three values the `data` parameter can be set to that corresponds to whole exome data `seqcap`, `seqcap_probe` and `tcga_mc3`. Note that `data = tcga_mc3` is not specific to the analysis of TCGA data, and can be used for exome data in general. The `tcga_mc3` contains classifiers for the largest number of tumor types. However, some tumor types, which do not have a corresponding classifier in `tcga_mc3` but in `seqcap` or `seqcap_probe` are `ewing` and `medullo`. The differences between the `tcga_mc3` and `seqcap` or `seqcap_probe` is the level of subsampling from WGS data that was determined based on specific mutation calls from TCGA data MC3 calls obtained from the PanCanAtlas database.
 
 ## Tumor-type tags
 You can find which tumor type corresponds to which `tumor_type` tag in `run()` function. 
