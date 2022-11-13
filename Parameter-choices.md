@@ -39,3 +39,6 @@ SigMA can be used without an MVA classifier. If there is no built-in model avail
 - `check_msi`: when set to TRUE includes MMRD related calculations
 - `add_sig3`: adds Sig3 to the set of signatures to be considered for that tumor type and a Sig3+ expected probability distribution calculated from Sig3 cluster in breast cancer data. Set it true to calculate likelihoods in tumor types where Sig3 has not been discovered in the analysis of WGS data which can happen when WGS dataset size is small or Sig3 is rare. 
 - `snv_cutoff`: minimum SNV counts for which a signature assignment will be made.
+
+# Using a custom classifier
+See the dedicated [page](https://github.com/parklab/SigMA/wiki/Optimize).
