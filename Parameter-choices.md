@@ -1,37 +1,20 @@
-### Tumor type and data tags
+You can train a classifier with SigMA without relying on built-in classifiers and for different choices of signature catalogs. 
 
-Using `list_tumor_types()` function you can see the options for `tumor_type` parameter for the `run()` function, similarly use `list_data_options()` to see the available `data` parameters. You can see if the SNV counts in your data aggrees with the mutation counts in the datasets for tuning the gradient boosting classifiers by running info(data, tumor_type). If the values disagree the cutoffs on the score listed in `Signature_3_mva` column of SigMA output needs to be optimized or a new model needs to be tuned. 
+# Using built-in classifiers
+
+## Tumor type and data tags
+
+### Choice of cosmic catalog
+For Sig3 prediction with gradient boosting classifiers use `cosmic_v2_inhouse` which contains v2 COSMIC catalog with the addition of signatures discovered from WGS data that did not match the catalog. 
+
+For MMRD prediction using `predict_mmrd` function using `cosmic_v3_inhouse` which contains v3 COSMIC catalog with the addition of the same signatures as in `cosmic_v2_inhouse`. 
+
+Other available catalogs, that can be used in the training of new models:
+- `cosmic_v3p2`: COSMIC catalog v3.2
+- `cosmic_v3p2_inhouse`: COSMIC catalog v3.2 with added signatures as described in the following [preprint](https://www.biorxiv.org/content/10.1101/2022.04.21.489082v1).
+
+### Which tumor type and data settings are compatible with a built in multivariate Sig3 classifier?
+Using `list_tumor_types()` function you can see the options for `tumor_type` parameter for the `run()` function, similarly use `list_data_options()` to see the available `data` parameters. You can see if the SNV counts in your data agree with the mutation counts in the datasets for tuning the gradient boosting classifiers by running an info(data, tumor_type). If the values disagree the cutoffs on the score listed in `Signature_3_mva` column of SigMA output need to be optimized, or a new model needs to be tuned. 
  
-Tags and descriptions of performance of SigMA for signature 3 detection. The exploratory tumor types should be used with `do_mva = F` and `do_assign = F` settings for the `run()` function for these tumor types if you want to investigate presence of Signature_3 set `add_sig3 = T` which will then allow assignment of Signature 3 to the tumors even if this signature was not discovered by NMF in the WGS data for these tumor types.
- 
-Tumor types with tuned MVA models
-
-| Tumor type                           | Tag           | Platform        |
-| ------------------------------------ | ------------- | --------------- |
-| Urothelial Bladder Cancer            | bladder       | Panel/Exome/WGS | 
-| Breast Cancer                        | breast        | Panel/Exome/WGS |
-| Oesophageal Carcinoma                | eso           | Panel/Exome/WGS |
-| Ewing Sarcoma                        | ewing         | Exome/WGS       |
-| Leiomyosarcoma                       | lms           | Panel/Exome/WGS |
-| Medulloblastoma                      | medullo       | Exome/WGS       |
-| Osteosarcoma                         | osteo         | Panel/Exome/WGS |
-| Ovarian Cancer                       | ovary         | Panel/Exome/WGS |
-| Pancreas Adenocarcinoma              | panc_ad       | Panel/Exome/WGS |
-| Pancreas Neuroendocrine              | panc_en       | Panel/Exome/WGS |
-| Prostate Adenocarcinoma              | prost         | Panel/Exome/WGS |
-| Stomach Adenocarcinoma               | stomach       | Panel/Exome/WGS |
-| Uterine corpus endometrial carcinoma | uterus        | Panel/Exome/WGS |
-
-Tumor types without tuned MVA models but with references calculated based on WGS
-
-| Tumor type                           | Tag           | 
-| ------------------------------------ | ------------- |  
-| Biliary Tract Cancer                 | biliary       | 
-| Cervical Cancer                      | cervix        | 
-| Colorectal Adenocarcinoma            | crc           | 
-| Glioblastoma                         | glioma        | 
-| Head and Neck Cancer                 | head          | 
-| Leukemia                             | leuk          |  
-| Lung Adenocarcinoma                  | lung          | 
-| Lymphoma                             | lymph         | 
-| Thyroid Cancer                       | thyroid       | 
+### Using SigMA without Sig3 classifier
+SigMA can be used without an MVA classifier. If there is no built-in model available Sig3 can still be studied by setting `do_mva = F` and `do_assign = F` in `run()` function. If you want to investigate the presence of Signature_3 set `add_sig3 = T` which will then allow the assignment of Signature 3 to the tumors even if this signature was not discovered by NMF in the WGS data for these tumor types, if it is already present for that tumor type in the WGS data no changes will be made.
