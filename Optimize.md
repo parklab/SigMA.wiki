@@ -1,6 +1,6 @@
 For obtaining the best performance it is important that the simulations used in the tuning of the MVA models agree with the dataset that is being analyzed, therefore we added the functionality for the users to easily optimize SigMA parameters for their dataset.
 
-# Train a new model
+# Option 1: Train a new model
 
 Training of the new model saving it to the local system files of SigMA is currently possible and it is the suggested option.
 
@@ -29,7 +29,7 @@ Note: Currently only quick simulations are available, while the simulations for 
 2. Add the model and the thresholds that correspond to certain FPR values using `add_gbm_model()` function. [See the example](https://github.com/parklab/SigMA/blob/8c84411d0f617b99bd0def60c796fae0ead63da6/examples/test_tune_example.R#L104-111)
 3. You saved a trained gradient boosting classifier in the external datafiles of SigMA (`SigMA/inst/extdata/gbm_models`) which can be accessed by `run()` function. Set the `data = <new_data>`, and `custom= T` and provide a trinucleotide normalization weight `norm96` in `run()` function. The trinucleotide frequency weight can be calculated using `get_trinuc_norm()` function.
 
-# Use an existing classifier but optimize the cut-off
+# Option 2: Use an existing classifier but optimize the cut-off
 
 You can use built in models and adjust the thresholds applied on the MVA score. The thresholds can be determined for specific sensitivity or false positive rate by generating new simulations that have matching SNV counts as in your dataset. 
 
@@ -126,5 +126,3 @@ The `categ` column in the saved lite file indicates summarizes the signature cat
 
 <a name="option2"></a>
 
-### Option 2: 
-You can tune a new model for your dataset, following the [tuning tutorial](https://github.com/parklab/SigMA/wiki/Training-a-new-model).
