@@ -3,18 +3,27 @@ You can train a classifier with SigMA without relying on built-in classifiers an
 # Using built-in classifiers
 
 ## Choice of catalog
+
+In `run()` function the catalog is defined using `catalog_name` parameter.
+
 For Sig3 prediction with gradient boosting classifiers use `cosmic_v2_inhouse` which contains v2 COSMIC catalog with the addition of signatures discovered from WGS data that did not match the catalog. 
 
 For MMRD prediction using `predict_mmrd` function using `cosmic_v3_inhouse` which contains v3 COSMIC catalog with the addition of the same signatures as in `cosmic_v2_inhouse`. 
 
 Other available catalogs, that can be used in the training of new models:
+- `cosmic_v2`: COSMIC catalog v2
 - `cosmic_v3p2`: COSMIC catalog v3.2
 - `cosmic_v3p2_inhouse`: COSMIC catalog v3.2 with added signatures as described in the following [preprint](https://www.biorxiv.org/content/10.1101/2022.04.21.489082v1).
 
-## Tumor type and data tags
+## The sequencing method panel, WES or WGS
+
+Is defined using the `data` parameter in `run()` function:
 
 ### There are three available classifiers for WES data, what is the difference?
 There are three values the `data` parameter can be set to that corresponds to whole exome data `seqcap`, `seqcap_probe` and the latest `tcga_mc3`. Note that `data = tcga_mc3` is not specific to the analysis of TCGA data but it only reflects the version of the TCGA mutation calls that were used in training of these models; these classifiers can also be used in exome data beyond TCGA if the mutation counts per sample are in agreement to that in TCGA. 
+
+## Tumor-type tags
+You can find which tumor type corresponds to which `tumor_type` tag in `run()` function. 
 
 ### Which tumor type and data settings are compatible with a built-in multivariate Sig3 classifier?
 Using `list_tumor_types()` function you can see the options for `tumor_type` parameter for the `run()` function, similarly use `list_data_options()` to see the available `data` parameters. You can see if the SNV counts in your data agree with the mutation counts in the datasets for tuning the gradient boosting classifiers by running an info(data, tumor_type). If the values disagree the cutoffs on the score listed in `Signature_3_mva` column of SigMA output need to be optimized, or a new model needs to be tuned. 
