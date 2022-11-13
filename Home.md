@@ -18,8 +18,6 @@
 
 [Optimize the algorithm for your dataset](Optimize)
 
-[Train a new model](Training-a-new-model)
-
 ## SigMA for MMRD detection
 
 [Creating the input file](MMRD-input-file-format)
