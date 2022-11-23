@@ -49,5 +49,5 @@ thresh$fdr # false discovery rate
 ```
 
 **Previous issues**
-Perhaps someone already asked the same question:
-https://github.com/parklab/SigMA/issues?q=is%3Aissue+
+
+Perhaps someone already asked the same question in one of the [previous issues](https://github.com/parklab/SigMA/issues?q=is%3Aissue+).
