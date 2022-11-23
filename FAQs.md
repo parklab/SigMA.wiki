@@ -47,3 +47,7 @@ thresh$sen # sensitivity at corresponding values
 thresh$fpr # false positive rate
 thresh$fdr # false discovery rate
 ```
+
+**Previous issues**
+Perhaps someone already asked the same question:
+https://github.com/parklab/SigMA/issues?q=is%3Aissue+
