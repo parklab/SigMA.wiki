@@ -1,5 +1,3 @@
-# **This page is under construction**
-
 ## MMRD classification
 
 ### Using gradient boosting classifier combining microsatellite instability and mutational signatures
