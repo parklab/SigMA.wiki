@@ -10,17 +10,8 @@ To calculate signature likelihoods and Sig3 detection the following is sufficien
 packages <- c("BSgenome",
     "BSgenome.Hsapiens.UCSC.hg19",
     "BSgenome.Hsapiens.UCSC.hg38",
-    "devtools",
-    "DT",
     "GenomicRanges",
-    "ggplot2",
-    "gbm",
-    "gridExtra",
     "IRanges",
-    "nnls",
-    "pheatmap",
-    "reshape2",
-    "Rmisc",
     "VariantAnnotation")
 
 if(getRversion() >= "3.6.0"){
